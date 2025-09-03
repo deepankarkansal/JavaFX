@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.Blend?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane minHeight="550.0" minWidth="500.0" style="-fx-background-image: url(&quot;file:///F:/JAVA/realjavaworkspace/Milk%20Man%20Assistant/src/generateBill/flower-background-pink-white-design-against-grey-31909896.jpg&quot;);" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/8.0.102" fx:controller="routineRegister.RoutineRegisterController">
+   <effect>
+      <Blend />
+   </effect>
+   <children>
+      <Label layoutX="104.0" layoutY="119.0" text="Month" textFill="#1307f5">
+         <font>
+            <Font name="Book Antiqua Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="281.0" layoutY="119.0" text="Year" textFill="#1307f5">
+         <font>
+            <Font name="Book Antiqua Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="138.0" layoutY="77.0" text="Mobile" textFill="#1307f5">
+         <font>
+            <Font name="Book Antiqua Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtMob" layoutX="196.0" layoutY="74.0" />
+      <ComboBox fx:id="comboMon" editable="true" layoutX="156.0" layoutY="116.0" prefHeight="25.0" prefWidth="89.0" visibleRowCount="5" />
+      <ComboBox fx:id="comboYear" editable="true" layoutX="318.0" layoutY="116.0" prefHeight="25.0" prefWidth="89.0" visibleRowCount="5" />
+      <Button layoutX="216.0" layoutY="153.0" mnemonicParsing="false" onAction="#getShow" prefHeight="30.0" prefWidth="80.0" text="Show" textFill="#1307f5">
+         <font>
+            <Font name="Book Antiqua Bold" size="14.0" />
+         </font>
+      </Button>
+      <TableView fx:id="tbl" layoutX="7.0" layoutY="202.0" prefHeight="295.0" prefWidth="485.0" />
+      <Label layoutX="106.0" layoutY="14.0" text="ROUTINE REGISTER" textFill="#1307f5">
+         <font>
+            <Font name="Book Antiqua Bold Italic" size="30.0" />
+         </font>
+      </Label>
+      <Separator layoutY="53.0" prefHeight="2.0" prefWidth="504.0" />
+      <Button layoutX="106.0" layoutY="506.0" mnemonicParsing="false" onAction="#doexport" prefHeight="30.0" prefWidth="120.0" text="Export to Excel " textFill="#1307f5">
+         <font>
+            <Font name="Book Antiqua Bold" size="14.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblEx" layoutX="249.0" layoutY="512.0" prefHeight="18.0" prefWidth="251.0" text="Exported..." textFill="#1307f5" visible="false">
+         <font>
+            <Font name="Book Antiqua Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Button layoutX="434.0" layoutY="59.0" mnemonicParsing="false" onAction="#doNew" prefHeight="30.0" prefWidth="58.0" text="New" textFill="#1307f5">
+         <font>
+            <Font name="Book Antiqua Bold" size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
